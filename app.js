@@ -5,7 +5,7 @@
     settings: "portexaSettings",
     template: "portexaSelectedTemplate"
 };
-const API_URL = "https://portexa-api-production-d0c2.up.railway.app";
+const API_URL = "https://portexa-api.onrender.com";
 
 function readJson(key, fallback) {
     try {
@@ -453,6 +453,10 @@ function initSettings() {
         window.location.href = "Dashboard.html";
     });
 }
+
+document.querySelector(".logout-btn")?.addEventListener("click", () => {
+    localStorage.clear();
+});
 
 initAuthForms();
 initCreatePage();
